@@ -137,7 +137,7 @@ revalidated as a patch during this check.
 - Python floor: `>=3.11,<3.14` for `pdomain-book-contracts`; `>=3.13,<3.14` for
   `pdomain-ocr-labeler-spa`.
 - Book-contracts commands: `just test`, `just ci` (lint, typecheck, test, build,
-  `docgraph check --strict`). No `AI=1` convention.
+  `agentic-docs check --strict`). No `AI=1` convention.
 - Labeler commands: `AI=1 just <recipe>` captures verbose output to `.ci-ai.log`; run
   `AI=1 just ci` before committing. `just test` excludes `e2e/` and the `slow`/`integration` markers
   by default.
