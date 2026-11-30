@@ -13,7 +13,7 @@
 
 Codex and other AI coding assistants: read [`CLAUDE.md`](CLAUDE.md),
 [`CODEX.md`](CODEX.md), [`CONVENTIONS.md`](CONVENTIONS.md), and
-[`AGENTIC-DOCS.md`](AGENTIC-DOCS.md)
+[`AGENT-PRACTICE-DOCS.md`](AGENT-PRACTICE-DOCS.md)
 in this directory for all agent guidance, workspace conventions, and
 workflow. This file is a static pointer; the authoritative content lives in
 those files.

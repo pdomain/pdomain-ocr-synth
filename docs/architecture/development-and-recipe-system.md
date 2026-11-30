@@ -24,7 +24,7 @@ image is [Synthesis pipeline](synthesis-pipeline.md).
 `just setup` runs `uv sync --locked --group all-dev` and installs pre-commit hooks.
 `just lint` fixes imports and lint issues; `just format` formats Python only.
 `just lint-check` checks formatting and lint without changing files.
-`just ci` runs setup, pre-commit, lint-check, typecheck, test, build, and strict agentic-docs.
+`just ci` runs setup, pre-commit, lint-check, typecheck, test, build, and strict agent-practice-docs.
 `AI=1 just <recipe>` captures the full output in `.ci-ai.log` and prints one result line.
 On failure, it also prints filtered failure sections.
 

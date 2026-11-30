@@ -15,7 +15,7 @@
   },
   "ignores": [
     "docs/archive/**",
-    // agentic-docs retires documents into docs/_archive/ and prepends its own
+    // agent-practice-docs retires documents into docs/_archive/ and prepends its own
     // "Retired — superseded by" banner above the title, which MD041 rejects.
     "docs/_archive/**"
   ]
