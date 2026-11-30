@@ -137,3 +137,5 @@ recipes/**/.overrides.yaml
 
 # AI=1 just output capture log
 .ci-ai.log
+/.docgraph/
+/.agentic-docs/
