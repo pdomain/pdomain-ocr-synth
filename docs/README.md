@@ -14,7 +14,7 @@
 
 How documentation is organized in this repo.
 
-Repository-wide documentation governance lives in [`AGENTIC-DOCS.md`](../AGENTIC-DOCS.md).
+Repository-wide documentation governance lives in [`AGENT-PRACTICE-DOCS.md`](../AGENT-PRACTICE-DOCS.md).
 
 | Folder | Purpose | Use when |
 | --- | --- | --- |

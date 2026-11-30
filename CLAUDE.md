@@ -13,7 +13,7 @@
 - **Disposition:** Retained as authoritative repository guidance.
 
 Start with [`AGENTS.md`](AGENTS.md) for the guidance chain and
-[`AGENTIC-DOCS.md`](AGENTIC-DOCS.md) for documentation governance.
+[`AGENT-PRACTICE-DOCS.md`](AGENT-PRACTICE-DOCS.md) for documentation governance.
 
 Recipe-driven synthetic OCR training-data generator; produces labeled
 image+text pairs for historical and specialty typography (first target:
@@ -30,7 +30,7 @@ and publishes. Its future labeled-dataset input contract is still unspecified.
 | `AI=1 just test` | `uv run pytest -n auto` |
 | `AI=1 just lint` / `AI=1 just lint-fix` | ruff fixes + Markdown lint; `lint-fix` also fixes Markdown |
 | `AI=1 just format` | ruff format only |
-| `AI=1 just ci` | setup → pre-commit → lint-check → typecheck → test → build → strict agentic-docs |
+| `AI=1 just ci` | setup → pre-commit → lint-check → typecheck → test → build → strict agent-practice-docs |
 | `AI=1 just schema` | regenerate `docs/specs/recipe.schema.json` from pydantic models |
 | `just fetch-fonts` | download Gaelic fonts (interactive — do not run non-interactively) |
 | `AI=1 just gaelic-preview` | render 50 preview samples for the Gaelic recipe (requires the recipe fonts) |
