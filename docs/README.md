@@ -14,7 +14,7 @@
 
 How documentation is organized in this repo.
 
-Repository-wide documentation governance lives in [`DOCGRAPH.md`](../DOCGRAPH.md).
+Repository-wide documentation governance lives in [`AGENTIC-DOCS.md`](../AGENTIC-DOCS.md).
 
 | Folder | Purpose | Use when |
 | --- | --- | --- |

@@ -117,6 +117,7 @@ exclude = [
     ".ci-ai.log",
     ".coverage*",
     ".docgraph/**",
+    ".agentic-docs/**",
     ".superpowers/**",
     ".worktrees/**",
     "worktrees/**",

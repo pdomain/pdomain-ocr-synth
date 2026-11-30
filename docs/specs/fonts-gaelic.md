@@ -177,7 +177,7 @@ recorded as `missing_glyph` skip entries in the manifest.
   Gaelic font paths/licenses, Makefile: fetch-fonts target, src/pdomain_ocr_synth/fonts.py.
 - **Accepted findings:** This is an operational reference, not a completed design: it explains
   the recipe's unbundled font set, licensing posture, fetch workflow, and validation behavior.
-  The script, recipe, Make target, and tests depend on those facts, and docgraph shows
+  The script, recipe, Make target, and tests depend on those facts, and agentic-docs shows
   recipe/spec/test inbound neighbors. It should remain active while the Gaelic recipe is
   supported.
 - **Effect on this document:** Status: `active`. Retained as an operational usage reference;
